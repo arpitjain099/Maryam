@@ -148,7 +148,7 @@ class main:
 			queries = [queries]
 		for query in queries:
 			if not query:continue
-			query = query.split('=')+['']
+			query = query.split('=', 1)+['']
 			name=query[0]
 			value=query[1]
 			params[page][name] = value
